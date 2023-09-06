@@ -29,7 +29,7 @@
      - Clicking on an artist should take me to their artist page.
 
 6. As a user, I want to create an artist page, where I can provide information about myself as an artist and showcase my work.
-   - When I'm logged in and on the artist creation page `/artists/create:
+   - When I'm logged in and on the artist creation page `/artists/create`:
      - I should see a form where I can enter my artist name, bio, profile picture, and links to my social media profiles.
      - After submission, my artist page should be created and visible to others.
 
